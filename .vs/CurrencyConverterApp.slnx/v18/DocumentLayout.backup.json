@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|c:\\users\\home\\desktop\\code a lot\\webpractice\\currencyconverterapp\\models\\currencymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|solutionrelative:models\\currencymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4276EF1E-FC51-4E1B-ACC2-3915359CF19A}|CurrencyConverterApp.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T11:12:47.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyModel.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\Models\\CurrencyModel.cs",
+              "RelativeDocumentMoniker": "Models\\CurrencyModel.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\Models\\CurrencyModel.cs*",
+              "RelativeToolTip": "Models\\CurrencyModel.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T11:50:36.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T11:20:41.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\Code a lot\\WebPractice\\CurrencyConverterApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T11:12:45.997Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

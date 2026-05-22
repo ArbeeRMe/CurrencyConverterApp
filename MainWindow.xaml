@@ -1,0 +1,16 @@
+﻿<!-- MainWindow.xaml -->
+<Window x:Class="CurrencyConverterApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Конвертер валют" Height="300" Width="400">
+    <StackPanel Margin="20">
+        <Label>Сумма:</Label>
+        <TextBox x:Name="AmountBox"/>
+        <Label>Из:</Label>
+        <ComboBox x:Name="FromBox" ItemsSource="{Binding Rates.Keys}"/>
+        <Label>В:</Label>
+        <ComboBox x:Name="ToBox" ItemsSource="{Binding Rates.Keys}"/>
+        <Button Content="Конвертировать" Margin="0 20" Click="ConvertClick"/>
+        <TextBlock x:Name="ResultLabel" FontSize="18" FontWeight="Bold"/>
+    </StackPanel>
+</Window>

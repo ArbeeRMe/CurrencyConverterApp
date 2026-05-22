@@ -1,0 +1,17 @@
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\bin\Debug\CurrencyConverterApp.exe.config
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\bin\Debug\CurrencyConverterApp.exe
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\bin\Debug\CurrencyConverterApp.pdb
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.csproj.AssemblyReference.cache
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\MainWindow.baml
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\MainWindow.g.cs
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\App.g.cs
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp_MarkupCompile.cache
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.g.resources
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.Properties.Resources.resources
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.csproj.GenerateResource.cache
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.csproj.CoreCompileInputs.cache
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\Currency.076DC2C1.Up2Date
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.exe
+C:\Users\Home\Desktop\Code a lot\WebPractice\CurrencyConverterApp\obj\Debug\CurrencyConverterApp.pdb
